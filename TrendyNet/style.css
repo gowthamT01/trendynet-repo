@@ -1,0 +1,335 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+.libertinus-sans-regular {
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.libertinus-sans-bold {
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.libertinus-sans-regular-italic {
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+.navbar-links {
+  display: flex;
+  column-gap: 20px;
+}
+.navbar-links a {
+  text-decoration: none;
+  color: #1d232c;
+}
+.navbar-links a:hover {
+  padding: 10px;
+  border-radius: 5px;
+
+  color: #0c0d0e;
+  box-shadow: rgba(136, 165, 191, 0.48) 6px 2px 16px 0px,
+    rgba(255, 255, 255, 0.8) -6px -2px 16px 0px;
+}
+.navbar-men-taggle {
+  display: none;
+}
+/*side navbar*/
+
+.side-navbar {
+  background-color: black;
+  width: 50%;
+  height: 100%;
+  position: fixed;
+  top: 0px;
+  left: -60%;
+  padding: 20px;
+  color: rgb(248, 237, 237);
+  transition: 1s;
+}
+.side-navbar-link {
+  margin-bottom: 30px;
+  transition: 0.8s ease-in;
+}
+.side-navbar-links a {
+  text-decoration: none;
+  color: rgb(250, 252, 253);
+  font-size: 20px;
+}
+.side-navbar-links a:hover {
+  color: aquamarine;
+  font-size: 25px;
+}
+/*header*/
+.header {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 50px;
+  margin-top: 20px;
+}
+.header-button {
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  margin-top: 10px;
+  background-color: rgb(22, 21, 22);
+  color: aliceblue;
+  border-radius: 5px;
+  font-size: bold;
+  cursor: pointer;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.header-button a {
+  text-decoration: none;
+  color: #f2f4f9;
+}
+.header-button a:hover {
+  color: #2092be;
+}
+/*services*/
+.service {
+  padding: 20px;
+}
+.header-image {
+  width: 300px;
+  height: 230px;
+}
+.header-image:hover {
+  width: 310px;
+  height: 240px;
+}
+.service-container-1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.service-container-2 div {
+  background-color: #f2f4f9;
+  border-radius: 5px;
+  padding: 20px;
+  margin-top: 30px;
+  margin: 10px;
+}
+.service-container-2 {
+  display: flex;
+  justify-content: space-between;
+}
+/*arrival*/
+.new-arrival {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.new-arrival-container {
+  margin-top: 40px;
+  position: relative;
+  flex-basis: 20%;
+  padding-left: 20px;
+  width: 300px;
+  height: 250px;
+  gap: 30px;
+}
+.new-arrival-container img {
+  width: 230px;
+  height: 200px;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px,
+    rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+.new-arrival button {
+  width: 100px;
+  height: 40px;
+  cursor: pointer;
+  margin-top: 10px;
+  color: #dadde2;
+  background-color: #1d232c;
+  position: absolute;
+  top: 40%;
+  left: 30%;
+
+  border: none;
+  border-radius: 4px;
+}
+.new-arrival button:hover {
+  background-color: #f2f4f9;
+}
+.new-arrival a {
+  text-decoration: none;
+  color: white;
+}
+.new-arrival a:hover {
+  color: BLACK;
+}
+
+.news {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.news input {
+  padding: 11px;
+  width: 80vw;
+  margin-bottom: 10px;
+  border: solid black 3px;
+}
+.news button {
+  color: #f2f4f9;
+  background-color: black;
+  border-radius: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  cursor: pointer;
+}
+.footer {
+  margin-top: 20px;
+  padding: 40px;
+  color: aliceblue;
+  background-color: #1d232c;
+}
+
+/*product sectio*/
+.priduct-section {
+  margin-top: 20px;
+}
+.product-search {
+  width: 80%;
+  border: solid black 2px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin: auto;
+}
+.product-search input {
+  border: none;
+  background-color: transparent;
+  width: 100%;
+}
+.product-search input {
+  outline: none;
+}
+.products {
+  padding: 50px;
+  padding-top: 30px;
+  margin-top: 30px;
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+}
+.product-box {
+  text-align: center;
+  flex-basis: 20%;
+  width: 220px;
+  height: 340px;
+  gap: 40px;
+  border: 1px solid black;
+}
+
+.product-box img {
+  margin-top: 20px;
+  border-radius: 5px;
+  width: 220px;
+  height: 270px;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px,
+    rgba(0, 0, 0, 0.22) 0px 15px 12px;
+}
+.product-box img:hover {
+  width: 230px;
+  height: 280px;
+  border: 2px solid rgb(51, 50, 50);
+}
+.product-box h3 {
+  padding-left: 10px;
+  margin-top: 10px;
+}
+
+/*contact*/
+.contact-container {
+  color: white;
+  background-color: black;
+  margin: 5%;
+  padding: 20px;
+  justify-content: space-between;
+
+  position: relative;
+  border: 2px solid gray;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+}
+.contact-container div {
+  justify-content: space-between;
+  display: flex;
+  flex-direction: column;
+}
+.contact-container input {
+  padding: 10px;
+  height: 30px;
+  border-radius: 5px;
+  border: 3px solid white;
+  background-color: #fcffff;
+}
+.contact-container input:hover {
+  background-color: #a1a6ac;
+}
+.contact-container textarea {
+  padding: 10px;
+  height: 50px;
+  border-radius: 5px;
+  border: 3px solid white;
+  background-color: #fcffff;
+}
+.contact-container button {
+  margin-top: 20px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  font-weight: bolder;
+  background-color: rgb(248, 243, 243);
+  height: 50px;
+  border-radius: 5px;
+}
+.contact-container button:hover {
+  background-color: black;
+  color: white;
+  cursor: pointer;
+  border: 2px solid white;
+}
+/*media query*/
+@media screen and (max-width: 600px) {
+  .navbar-men-taggle {
+    display: block;
+  }
+  .navbar-links {
+    display: none;
+  }
+  .header-image {
+    display: none;
+  }
+  .service-container-1 {
+    display: none;
+  }
+  .service-container-2 {
+    flex-direction: column;
+  }
+}
